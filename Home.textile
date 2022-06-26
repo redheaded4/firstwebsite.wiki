@@ -1,0 +1,6 @@
+``Welcome to the firstwebsite wiki!
+![signal-2022-06-24-13-13-47-306](https://user-images.githubusercontent.com/105547428/175837706-c8a20207-fdf7-4b6d-916a-f7d07ce4cb29.jpg)
+![Screenshot_20220620-135906_Code Editor](https://user-images.githubusercontent.com/105547428/175837707-64f26d67-4765-43b8-a511-40478d50a8c6.jpg)
+
+``<h1>Mihai</h1>
+<h2 style="color:red; background-color:blue;">De ce mihai este ultimul ratat</h2>
